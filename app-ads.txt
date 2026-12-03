@@ -54,3 +54,10 @@ onetag.com, 98b7808fda016f2, DIRECT
 onetag.com, 98b7808fda016f2-OB, DIRECT
 video.unrulymedia.com, 586616193, RESELLER
 smartadserver.com, 4111, RESELLER
+
+# Equativ
+smartadserver.com, 4194-OB, RESELLER, 060d053dcf45cbf3
+smartadserver.com, 4194, RESELLER, 060d053dcf45cbf3
+sharethrough.com, 4194-OB, RESELLER, 060d053dcf45cbf3
+sharethrough.com, 4194, RESELLER, 060d053dcf45cbf3
+
